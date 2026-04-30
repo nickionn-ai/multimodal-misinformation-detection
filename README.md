@@ -4,6 +4,13 @@ A machine learning project that explores how combining **textual and visual info
 
 ---
 
+## 🔗 Live Preview
+
+👉 Open the full project with outputs here:  
+[View HTML version](./advanced_multimodal_misinformation_detection.html)
+
+---
+
 ## 📌 Overview
 
 Misinformation is increasingly multimodal — combining misleading text with deceptive images.
@@ -17,6 +24,63 @@ We implement and compare:
 * Multimodal neural fusion model
 
 ---
+
+## ⚙️ How to Run
+
+Follow the steps below to set up and run the project locally.
+
+### 1. Clone the repository
+
+bash
+git clone https://github.com/nickionn-ai/multimodal-misinformation-detection.git
+cd multimodal-misinformation-detection
+
+
+### 2. Create a virtual environment (recommended)
+
+bash
+python -m venv venv
+source venv/bin/activate   # On Windows: venv\Scripts\activate
+
+
+### 3. Install dependencies
+bash
+pip install -r requirements.txt
+
+
+### 4. Launch Jupyter Notebook
+bash
+jupyter notebook
+
+
+### 5. Run the project
+- Open `advanced_multimodal_misinformation_detection.ipynb`
+- Run all cells step-by-step
+- Results, plots, and evaluation will be generated automatically
+
+---
+
+## 🧪 Running Inference
+
+The notebook includes a demo function to run predictions on new data:
+
+- Input:
+  - Text
+  - Image
+- Output:
+  - Predicted class
+  - Confidence score
+
+You can modify the sample inputs in the demo section to test your own examples.
+
+---
+
+## 💡 Notes
+
+- Make sure all image paths in the dataset are valid
+- If running on GPU, ensure CUDA is properly configured
+- First run may take longer due to model loading
+
 
 ## 🚀 Key Results
 
